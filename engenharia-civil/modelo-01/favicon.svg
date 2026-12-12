@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Monograma EP Eduardo Peixoto Engenharia Civil">
+  <rect width="64" height="64" rx="2" fill="#142D4C"/>
+  <!-- Structural blueprint framing grid -->
+  <path d="M8 8H56V56H8Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+  <path d="M32 8V56M8 32H56" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <!-- Corner structural registration marks -->
+  <path d="M8 14V8H14M50 8H56V14M56 50V56H50M14 56H8V50" fill="none" stroke="#FFFFFF" stroke-width="1.75"/>
+  <!-- Architectural E monogram -->
+  <path d="M16 19H29.5V23H20.5V29.75H28V33.75H20.5V41H29.5V45H16V19Z" fill="#FFFFFF"/>
+  <!-- Architectural P monogram -->
+  <path d="M34.5 19H44.5C47.8 19 50 21.1 50 24.5V28.5C50 31.9 47.8 34 44.5 34H39V45H34.5V19ZM39 23V30H43.8C45 30 45.6 29.3 45.6 28.2V24.8C45.6 23.7 45 23 43.8 23H39Z" fill="#FFFFFF"/>
+</svg>

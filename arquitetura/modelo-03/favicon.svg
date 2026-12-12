@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Bento e Vieira Arquitetura">
+  <rect x="2" y="2" width="60" height="60" rx="4" fill="#234744"/>
+  <rect x="7" y="7" width="50" height="50" rx="2" fill="none" stroke="#F8F8F6" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- Architectural interlocking plan mark: geometric B + V -->
+  <path d="M16 17H30C33.8 17 36.5 19.3 36.5 22.8C36.5 25.4 34.8 27.4 32.3 28.2C35.3 29 37.5 31.3 37.5 34.5C37.5 38.5 34.4 41 30 41H16V17ZM20.5 21V26.6H29.1C31 26.6 32.1 25.5 32.1 23.8C32.1 22.1 31 21 29.1 21H20.5ZM20.5 30.4V37H29.6C31.7 37 33 35.8 33 33.7C33 31.6 31.7 30.4 29.6 30.4H20.5Z" fill="#F8F8F6"/>
+  <path d="M35.5 23L42.8 47H47.2L53.5 23H48.8L44.9 39.6L40.3 23H35.5Z" fill="#F8F8F6"/>
+  <line x1="16" y1="47" x2="36" y2="47" stroke="#F8F8F6" stroke-width="2"/>
+</svg>

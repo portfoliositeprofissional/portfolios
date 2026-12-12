@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Estúdio Linhas">
+  <rect width="64" height="64" fill="#FAF9F7"/>
+  <rect x="2" y="2" width="60" height="60" fill="none" stroke="#D8D5CE" stroke-width="1.5"/>
+  <line x1="34" y1="8" x2="34" y2="56" stroke="#D8D5CE" stroke-width="1"/>
+  <line x1="8" y1="32" x2="56" y2="32" stroke="#D8D5CE" stroke-width="1"/>
+  <!-- Architectural E -->
+  <path d="M14 16H28M14 32H26M14 48H28M14 16V48" fill="none" stroke="#151515" stroke-width="3.2" stroke-linecap="square"/>
+  <!-- Architectural L -->
+  <path d="M39 16V48H52" fill="none" stroke="#151515" stroke-width="3.2" stroke-linecap="square"/>
+</svg>

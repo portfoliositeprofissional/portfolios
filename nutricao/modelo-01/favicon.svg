@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Monograma botânico Helena Vasconcelos">
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#3F5E4D"/>
+  <path d="M18 48V28C18 20.268 24.268 14 32 14C39.732 14 46 20.268 46 28V48" fill="none" stroke="#FAF9F5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 48V23" fill="none" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M32 39C25.5 38.2 22.5 33.4 23.2 27.6C28.8 28.1 32 32.2 32 39Z" fill="none" stroke="#FAF9F5" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M32 34C38.5 33.2 41.5 28.4 40.8 22.6C35.2 23.1 32 27.2 32 34Z" fill="none" stroke="#FAF9F5" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="16" y1="48" x2="48" y2="48" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

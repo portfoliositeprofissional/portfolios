@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Projetos e Estudos Conceituais | Bento &amp; Vieira Arquitetura</title>
+  <meta name="description" content="Galeria interativa de estudos conceituais em arquitetura residencial, comercial e de interiores da Bento e Vieira Arquitetura com ampliação em prancha.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Projetos e Estudos Conceituais | Bento &amp; Vieira Arquitetura">
+  <meta property="og:description" content="Explore estudos arquitetônicos conceituais filtráveis por tipologia com foco em luz natural, proporção e materialidade.">
+  <meta property="og:image" content="./assets/images/og-share.jpg">
+
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <div class="scroll-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Bento e Vieira Arquitetura, página inicial">
+        <svg class="brand__mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="4" fill="#234744"/>
+          <rect x="7" y="7" width="50" height="50" rx="2" fill="none" stroke="#F8F8F6" stroke-opacity="0.28" stroke-width="1.5"/>
+          <path d="M16 17H30C33.8 17 36.5 19.3 36.5 22.8C36.5 25.4 34.8 27.4 32.3 28.2C35.3 29 37.5 31.3 37.5 34.5C37.5 38.5 34.4 41 30 41H16V17ZM20.5 21V26.6H29.1C31 26.6 32.1 25.5 32.1 23.8C32.1 22.1 31 21 29.1 21H20.5ZM20.5 30.4V37H29.6C31.7 37 33 35.8 33 33.7C33 31.6 31.7 30.4 29.6 30.4H20.5Z" fill="#F8F8F6"/>
+          <path d="M35.5 23L42.8 47H47.2L53.5 23H48.8L44.9 39.6L40.3 23H35.5Z" fill="#F8F8F6"/>
+          <line x1="16" y1="47" x2="36" y2="47" stroke="#F8F8F6" stroke-width="2"/>
+        </svg>
+        <span class="brand__name">Bento &amp; Vieira</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a class="desktop-nav__link" href="./index.html">Início</a>
+        <a class="desktop-nav__link" href="./escritorio.html">Escritório</a>
+        <a class="desktop-nav__link" href="./projetos.html" aria-current="page">Projetos</a>
+        <a class="desktop-nav__link" href="./servicos.html">Serviços</a>
+        <a class="desktop-nav__link" href="./contato.html">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm header-cta" href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">
+          Converse conosco
+        </a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu de navegação">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"/>
+            <line x1="19" y1="5" x2="5" y2="19"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Navegação móvel" hidden>
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="./index.html">Início</a></li>
+      <li><a class="mobile-nav__link" href="./escritorio.html">Escritório</a></li>
+      <li><a class="mobile-nav__link" href="./projetos.html" aria-current="page">Projetos</a></li>
+      <li><a class="mobile-nav__link" href="./servicos.html">Serviços</a></li>
+      <li><a class="mobile-nav__link" href="./contato.html">Contato</a></li>
+    </ul>
+    <a class="btn btn--primary mobile-nav__cta" href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">
+      Converse conosco
+    </a>
+  </nav>
+
+  <main id="conteudo-principal">
+    <!-- Page Intro -->
+    <section class="page-intro" aria-labelledby="page-heading">
+      <div class="container page-intro__inner">
+        <div>
+          <span class="eyebrow">Galeria de estudos</span>
+          <h1 id="page-heading" class="page-intro__title">Estudos arquitetônicos conceituais.</h1>
+        </div>
+        <p class="page-intro__lead">Seleção de estudos conceituais que traduzem nossa abordagem em volumetria, iluminação natural, circulação e escolha material nas escalas residencial, de interiores e comercial.</p>
+      </div>
+    </section>
+
+    <!-- Filterable Gallery -->
+    <section class="section section--stone" aria-labelledby="galeria-heading">
+      <div class="container">
+        <h2 id="galeria-heading" class="sr-only">Catálogo filtrável de estudos conceituais</h2>
+
+        <div class="gallery-toolbar">
+          <div class="filter-group" role="group" aria-label="Filtrar estudos conceituais por categoria">
+            <button class="filter-btn" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button class="filter-btn" type="button" data-filter="residencial" aria-pressed="false">Residencial</button>
+            <button class="filter-btn" type="button" data-filter="interiores" aria-pressed="false">Interiores</button>
+            <button class="filter-btn" type="button" data-filter="comercial" aria-pressed="false">Comercial</button>
+          </div>
+          <p class="gallery-count" data-gallery-count aria-live="polite">Exibindo 6 estudos conceituais</p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Study 1: Residencial -->
+          <article
+            class="project-card"
+            data-project-card
+            data-category="residencial"
+            data-image="./assets/images/hero.webp"
+            data-width="960"
+            data-height="640"
+            data-alt="Fachada contemporânea da Residência Mirante do Vale com planos horizontais e iluminação ao entardecer"
+            data-title="Residência Mirante do Vale"
+            data-meta="Residencial | Estudo conceitual"
+            data-desc="Estudo residencial em dois pavimentos que organiza áreas sociais abertas ao jardim no térreo e suítes protegidas por balanços generosos no pavimento superior."
+          >
+            <button class="project-card__trigger" type="button" data-lightbox-open aria-label="Ampliar estudo Residência Mirante do Vale">
+              <img
+                src="./assets/images/hero.webp"
+                alt="Fachada contemporânea da Residência Mirante do Vale com planos horizontais e iluminação ao entardecer"
+                width="960"
+                height="640"
+                loading="eager"
+                fetchpriority="high"
+              >
+            </button>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Residencial</span>
+                <span class="project-card__nature">Estudo conceitual</span>
+              </div>
+              <h3 class="project-card__title">Residência Mirante do Vale</h3>
+              <p class="project-card__desc">Volumes horizontais sombreados, grandes esquadrias e transição contínua entre estar social e jardim perimetral.</p>
+              <div class="project-card__footer">
+                <span class="project-card__spec">Concreto, madeira e vidro</span>
+                <button class="project-card__zoom" type="button" data-lightbox-open>Ampliar prancha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Study 2: Comercial -->
+          <article
+            class="project-card"
+            data-project-card
+            data-category="comercial"
+            data-image="./assets/images/gallery.webp"
+            data-width="960"
+            data-height="720"
+            data-alt="Volume contemporâneo da Galeria Cobre Contemporânea com revestimento metálico acobreado"
+            data-title="Galeria Cobre Contemporânea"
+            data-meta="Comercial | Estudo conceitual"
+            data-desc="Estudo de arquitetura comercial com envoltória metálica em bronze acobreado, concebido para oferecer identidade marcante e iluminação interna controlada."
+          >
+            <button class="project-card__trigger" type="button" data-lightbox-open aria-label="Ampliar estudo Galeria Cobre Contemporânea">
+              <img
+                src="./assets/images/gallery.webp"
+                alt="Volume contemporâneo da Galeria Cobre Contemporânea com revestimento metálico acobreado"
+                width="960"
+                height="720"
+                loading="lazy"
+              >
+            </button>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Comercial</span>
+                <span class="project-card__nature">Estudo conceitual</span>
+              </div>
+              <h3 class="project-card__title">Galeria Cobre Contemporânea</h3>
+              <p class="project-card__desc">Volumetria escultural de presença urbana com revestimento metálico facetado e espaços expositivos flexíveis.</p>
+              <div class="project-card__footer">
+                <span class="project-card__spec">Chapa acobreada e aço</span>
+                <button class="project-card__zoom" type="button" data-lightbox-open>Ampliar prancha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Study 3: Interiores -->
+          <article
+            class="project-card"
+            data-project-card
+            data-category="interiores"
+            data-image="./assets/images/about.webp"
+            data-width="960"
+            height="640"
+            data-alt="Interior do Living Jardim Interno com mobiliário neutro, madeira clara e luz natural suave"
+            data-title="Living Jardim Interno"
+            data-meta="Interiores | Estudo conceitual"
+            data-desc="Estudo de interiores voltado à calma espacial, combinando marcenaria linear, paleta mineral neutra, iluminação indireta e integração visual com a vegetação."
+          >
+            <button class="project-card__trigger" type="button" data-lightbox-open aria-label="Ampliar estudo Living Jardim Interno">
+              <img
+                src="./assets/images/about.webp"
+                alt="Interior do Living Jardim Interno com mobiliário neutro, madeira clara e luz natural suave"
+                width="960"
+                height="640"
+                loading="lazy"
+              >
+            </button>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Interiores</span>
+                <span class="project-card__nature">Estudo conceitual</span>
+              </div>
+              <h3 class="project-card__title">Living Jardim Interno</h3>
+              <p class="project-card__desc">Estar integrado com marcenaria contínua, tecidos naturais e luz difusa calibrada para leitura e convivência.</p>
+              <div class="project-card__footer">
+                <span class="project-card__spec">Madeira natural e linho</span>
+                <button class="project-card__zoom" type="button" data-lightbox-open>Ampliar prancha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Study 4: Interiores -->
+          <article
+            class="project-card"
+            data-project-card
+            data-category="interiores"
+            data-image="./assets/images/detail.webp"
+            data-width="960"
+            data-height="640"
+            data-alt="Escada escultural em concreto aparente do estudo Circulação Escultural em Concreto"
+            data-title="Circulação Escultural em Concreto"
+            data-meta="Interiores | Estudo conceitual"
+            data-desc="Estudo de detalhe construtivo que transforma o eixo de circulação vertical em elemento arquitetônico protagonista por meio de linhas puras e incidência lateral de luz."
+          >
+            <button class="project-card__trigger" type="button" data-lightbox-open aria-label="Ampliar estudo Circulação Escultural em Concreto">
+              <img
+                src="./assets/images/detail.webp"
+                alt="Escada escultural em concreto aparente do estudo Circulação Escultural em Concreto"
+                width="960"
+                height="640"
+                loading="lazy"
+              >
+            </button>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Interiores</span>
+                <span class="project-card__nature">Estudo conceitual</span>
+              </div>
+              <h3 class="project-card__title">Circulação Escultural em Concreto</h3>
+              <p class="project-card__desc">Geometria limpa em concreto moldado in loco com desenho preciso de degraus, guarda-corpo e iluminação rasante.</p>
+              <div class="project-card__footer">
+                <span class="project-card__spec">Concreto aparente e reboco</span>
+                <button class="project-card__zoom" type="button" data-lightbox-open>Ampliar prancha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Study 5: Residencial -->
+          <article
+            class="project-card"
+            data-project-card
+            data-category="residencial"
+            data-image="./assets/images/hero.webp"
+            data-width="960"
+            data-height="640"
+            data-alt="Detalhe de implantação da Casa Planalto em Dois Níveis com destaque para varandas e iluminação noturna"
+            data-title="Casa Planalto em Dois Níveis"
+            data-meta="Residencial | Estudo conceitual"
+            data-desc="Estudo conceitual para lote em aclive suave, explorando recuos sombreados, varanda superior protegida e iluminação arquitetônica quente ao cair da tarde."
+          >
+            <button class="project-card__trigger project-card__trigger--crop-right" type="button" data-lightbox-open aria-label="Ampliar estudo Casa Planalto em Dois Níveis">
+              <img
+                src="./assets/images/hero.webp"
+                alt="Detalhe de implantação da Casa Planalto em Dois Níveis com destaque para varandas e iluminação noturna"
+                width="960"
+                height="640"
+                loading="lazy"
+              >
+            </button>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Residencial</span>
+                <span class="project-card__nature">Estudo conceitual</span>
+              </div>
+              <h3 class="project-card__title">Casa Planalto em Dois Níveis</h3>
+              <p class="project-card__desc">Implantação escalonada pensada para ventilação cruzada, conforto térmico e vista controlada sobre o bairro.</p>
+              <div class="project-card__footer">
+                <span class="project-card__spec">Alvenaria, aço e esquadrias</span>
+                <button class="project-card__zoom" type="button" data-lightbox-open>Ampliar prancha</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Study 6: Comercial -->
+          <article
+            class="project-card"
+            data-project-card
+            data-category="comercial"
+            data-image="./assets/images/gallery.webp"
+            data-width="960"
+            data-height="720"
+            data-alt="Composição de fachada metálica do estudo Ateliê Metálico Sul com planos inclinados em bronze"
+            data-title="Ateliê Metálico Sul"
+            data-meta="Comercial | Estudo conceitual"
+            data-desc="Estudo conceitual para sede de estúdio criativo e atendimento corporativo, articulando fachada de baixa manutenção, pé-direito amplo e recepção luminosa."
+          >
+            <button class="project-card__trigger project-card__trigger--crop-low" type="button" data-lightbox-open aria-label="Ampliar estudo Ateliê Metálico Sul">
+              <img
+                src="./assets/images/gallery.webp"
+                alt="Composição de fachada metálica do estudo Ateliê Metálico Sul com planos inclinados em bronze"
+                width="960"
+                height="720"
+                loading="lazy"
+              >
+            </button>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Comercial</span>
+                <span class="project-card__nature">Estudo conceitual</span>
+              </div>
+              <h3 class="project-card__title">Ateliê Metálico Sul</h3>
+              <p class="project-card__desc">Sede institucional compacta com envelope metálico durável, áreas de trabalho silenciosas e recepção integrada.</p>
+              <div class="project-card__footer">
+                <span class="project-card__spec">Painel metálico e pedra</span>
+                <button class="project-card__zoom" type="button" data-lightbox-open>Ampliar prancha</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="section section--canvas" aria-labelledby="cta-projetos-heading">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div class="cta-band__copy">
+            <h2 id="cta-projetos-heading" class="cta-band__title">Quer desenvolver um estudo sob medida para seu espaço?</h2>
+            <p class="cta-band__text">Conte pelo WhatsApp qual tipologia você planeja construir ou reformar para conversarmos sobre o escopo ideal.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">
+              Converse conosco
+            </a>
+            <a class="btn btn--secondary" href="./servicos.html">Conhecer serviços</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Lightbox Modal -->
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__sheet">
+      <div class="lightbox__bar">
+        <span class="lightbox__counter" data-lightbox-counter>Prancha 1 de 6</span>
+        <div class="lightbox__controls">
+          <button class="lightbox__btn" type="button" data-lightbox-prev aria-label="Estudo anterior">Anterior</button>
+          <button class="lightbox__btn" type="button" data-lightbox-next aria-label="Próximo estudo">Próximo</button>
+          <button class="lightbox__btn" type="button" data-lightbox-close aria-label="Fechar visualização ampliada">Fechar</button>
+        </div>
+      </div>
+
+      <div class="lightbox__stage">
+        <img
+          class="lightbox__img"
+          data-lightbox-img
+          src="./assets/images/hero.webp"
+          alt="Visualização ampliada de estudo arquitetônico conceitual"
+          width="960"
+          height="640"
+        >
+      </div>
+
+      <div class="lightbox__caption">
+        <div>
+          <p class="lightbox__meta" data-lightbox-meta>Residencial | Estudo conceitual</p>
+          <h3 id="lightbox-title" class="lightbox__title" data-lightbox-title>Residência Mirante do Vale</h3>
+          <p class="lightbox__desc" data-lightbox-desc>Estudo residencial em dois pavimentos que organiza áreas sociais abertas ao jardim no térreo e suítes protegidas por balanços generosos no pavimento superior.</p>
+        </div>
+        <a class="btn btn--primary btn--sm" href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">
+          Falar sobre este estilo
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="./index.html" aria-label="Bento e Vieira Arquitetura">
+            <svg class="brand__mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+              <rect x="2" y="2" width="60" height="60" rx="4" fill="#234744"/>
+              <rect x="7" y="7" width="50" height="50" rx="2" fill="none" stroke="#F8F8F6" stroke-opacity="0.28" stroke-width="1.5"/>
+              <path d="M16 17H30C33.8 17 36.5 19.3 36.5 22.8C36.5 25.4 34.8 27.4 32.3 28.2C35.3 29 37.5 31.3 37.5 34.5C37.5 38.5 34.4 41 30 41H16V17ZM20.5 21V26.6H29.1C31 26.6 32.1 25.5 32.1 23.8C32.1 22.1 31 21 29.1 21H20.5ZM20.5 30.4V37H29.6C31.7 37 33 35.8 33 33.7C33 31.6 31.7 30.4 29.6 30.4H20.5Z" fill="#F8F8F6"/>
+              <path d="M35.5 23L42.8 47H47.2L53.5 23H48.8L44.9 39.6L40.3 23H35.5Z" fill="#F8F8F6"/>
+              <line x1="16" y1="47" x2="36" y2="47" stroke="#F8F8F6" stroke-width="2"/>
+            </svg>
+            <span class="brand__name">Bento &amp; Vieira Arquitetura</span>
+          </a>
+          <p class="footer-brand-desc">Arquitetura contemporânea residencial, comercial e de interiores com foco em clareza espacial e precisão construtiva.</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navegação</h2>
+          <ul class="footer-nav">
+            <li><a href="./index.html">Início</a></li>
+            <li><a href="./escritorio.html">Escritório</a></li>
+            <li><a href="./projetos.html">Projetos</a></li>
+            <li><a href="./servicos.html">Serviços</a></li>
+            <li><a href="./contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Contato e referência</h2>
+          <div class="footer-contact">
+            <p><span class="footer-contact__label">WhatsApp:</span> <a href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">(14) 99895-1657</a></p>
+            <p><span class="footer-contact__label">Localização de referência:</span> Rua Vitório Christoni, 1500, Vila São Luiz, Ourinhos, SP, CEP 19911-200</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Bento &amp; Vieira Arquitetura. Todos os direitos reservados.</p>
+        <p class="footer-disclaimer">Identidade ilustrativa.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Voltar ao topo da página">
+    <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M10 15V5M5 10L10 5L15 10"/>
+    </svg>
+  </button>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

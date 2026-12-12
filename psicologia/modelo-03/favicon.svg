@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Espaço Vínculo Psicologia">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#FBF9F7" stroke="#DED8D0" stroke-width="2"/>
+  <path d="M15 32C15 22.611 22.611 15 32 15C36.694 15 40.944 16.903 44.021 19.979" fill="none" stroke="#325063" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M49 32C49 41.389 41.389 49 32 49C27.306 49 23.056 47.097 19.979 44.021" fill="none" stroke="#325063" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M23.5 26.5H31.5M23.5 32H30M23.5 37.5H31.5M23.5 26.5V37.5" fill="none" stroke="#22292E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34.5 26.5L39 37.5L43.5 26.5" fill="none" stroke="#325063" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

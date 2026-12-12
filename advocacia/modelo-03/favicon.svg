@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Monograma RC Rocha Cavalcanti">
+  <rect x="2" y="2" width="60" height="60" rx="4" fill="#1A2330"/>
+  <rect x="6" y="6" width="52" height="52" rx="2" fill="none" stroke="#7D5B34" stroke-width="1.5"/>
+  <path d="M16 44V20h9.5c4.7 0 7.7 2.4 7.7 6.3 0 2.9-1.7 5-4.5 5.8L33.8 44h-3.9l-4.7-11.2H19.6V44H16zm3.6-14.2h5.6c2.8 0 4.4-1.3 4.4-3.5 0-2.2-1.6-3.4-4.4-3.4h-5.6v6.9z" fill="#F7F8FA"/>
+  <path d="M48.4 39.2c-1.5 1.3-3.4 2-5.7 2-4.8 0-7.7-3.4-7.7-9.2 0-5.8 3-9.2 7.8-9.2 2.2 0 4 .7 5.5 1.9l1.4-2.7c-1.8-1.4-4.2-2.2-7-2.2-6.8 0-11.5 4.8-11.5 12.2 0 7.5 4.6 12.2 11.3 12.2 3 0 5.5-.9 7.3-2.5l-1.4-2.5z" fill="#D4DCE5"/>
+  <rect x="16" y="48.5" width="32" height="2" fill="#7D5B34"/>
+</svg>

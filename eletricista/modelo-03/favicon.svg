@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="NorteVolt">
+  <rect width="40" height="40" rx="6" fill="#16324F"/>
+  <path d="M8 29V11h3.2l7.6 11.4V11H22v18h-3.1l-7.7-11.5V29H8z" fill="#FFFFFF"/>
+  <path d="M23.5 11h3.3l3.1 11.8L33 11h3.2L31.4 29h-3.1L23.5 11z" fill="#FFFFFF"/>
+  <polygon points="20.4,5.5 17.5,14.5 21,14.5 19.2,21 24.4,12.2 20.9,12.2" fill="#C97E00"/>
+  <rect x="8" y="32.5" width="24" height="2" rx="1" fill="#C97E00"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Monograma DM Duarte Monteiro">
+  <rect x="0" y="0" width="64" height="64" fill="#141416"/>
+  <rect x="0" y="58" width="64" height="6" fill="#7C2D3A"/>
+  <path fill="#F6F6F4" fill-rule="evenodd" d="M8 15H19C25.6 15 29.5 19.8 29.5 30C29.5 40.2 25.6 45 19 45H8V43.2H11V16.8H8V15ZM15.4 17V43H18.8C22.8 43 24.8 39.2 24.8 30C24.8 20.8 22.8 17 18.8 17H15.4Z"/>
+  <path fill="#F6F6F4" d="M33 15H39.4L45.3 34.5L51.2 15H56V16.8H53.8V43.2H56V45H47.2V43.2H49.4V24.2L44.2 41.2H42.8L37.4 23.4V43.2H39.8V45H33V43.2H35.2V16.8H33V15Z"/>
+</svg>

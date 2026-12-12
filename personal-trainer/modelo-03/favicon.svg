@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Apex Movimento">
+  <rect width="64" height="64" rx="10" fill="#16191D"/>
+  <path d="M32 11L52 51H42.2L32 29.8L21.8 51H12L32 11Z" fill="#FFFFFF"/>
+  <path d="M32 34L40.5 51H23.5L32 34Z" fill="#BD2323"/>
+</svg>

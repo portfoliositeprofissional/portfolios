@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Bento &amp; Vieira Arquitetura | Projetos Contemporâneos e Interiores</title>
+  <meta name="description" content="Escritório institucional de arquitetura contemporânea. Projetos residenciais, comerciais, interiores e estudos espaciais com rigor técnico e materialidade precisa.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Bento &amp; Vieira Arquitetura | Projetos Contemporâneos e Interiores">
+  <meta property="og:description" content="Arquitetura residencial, comercial e de interiores desenvolvida com clareza espacial, luz natural e rigor projetual.">
+  <meta property="og:image" content="./assets/images/og-share.jpg">
+
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <div class="scroll-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Bento e Vieira Arquitetura, página inicial">
+        <svg class="brand__mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="4" fill="#234744"/>
+          <rect x="7" y="7" width="50" height="50" rx="2" fill="none" stroke="#F8F8F6" stroke-opacity="0.28" stroke-width="1.5"/>
+          <path d="M16 17H30C33.8 17 36.5 19.3 36.5 22.8C36.5 25.4 34.8 27.4 32.3 28.2C35.3 29 37.5 31.3 37.5 34.5C37.5 38.5 34.4 41 30 41H16V17ZM20.5 21V26.6H29.1C31 26.6 32.1 25.5 32.1 23.8C32.1 22.1 31 21 29.1 21H20.5ZM20.5 30.4V37H29.6C31.7 37 33 35.8 33 33.7C33 31.6 31.7 30.4 29.6 30.4H20.5Z" fill="#F8F8F6"/>
+          <path d="M35.5 23L42.8 47H47.2L53.5 23H48.8L44.9 39.6L40.3 23H35.5Z" fill="#F8F8F6"/>
+          <line x1="16" y1="47" x2="36" y2="47" stroke="#F8F8F6" stroke-width="2"/>
+        </svg>
+        <span class="brand__name">Bento &amp; Vieira</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a class="desktop-nav__link" href="./index.html" aria-current="page">Início</a>
+        <a class="desktop-nav__link" href="./escritorio.html">Escritório</a>
+        <a class="desktop-nav__link" href="./projetos.html">Projetos</a>
+        <a class="desktop-nav__link" href="./servicos.html">Serviços</a>
+        <a class="desktop-nav__link" href="./contato.html">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm header-cta" href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">
+          Converse conosco
+        </a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu de navegação">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"/>
+            <line x1="19" y1="5" x2="5" y2="19"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Navegação móvel" hidden>
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="./index.html" aria-current="page">Início</a></li>
+      <li><a class="mobile-nav__link" href="./escritorio.html">Escritório</a></li>
+      <li><a class="mobile-nav__link" href="./projetos.html">Projetos</a></li>
+      <li><a class="mobile-nav__link" href="./servicos.html">Serviços</a></li>
+      <li><a class="mobile-nav__link" href="./contato.html">Contato</a></li>
+    </ul>
+    <a class="btn btn--primary mobile-nav__cta" href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">
+      Converse conosco
+    </a>
+  </nav>
+
+  <main id="conteudo-principal">
+    <!-- Hero Showcase -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-heading" class="hero-title">Arquitetura contemporânea em luz e proporção.</h1>
+          <p class="hero-lead">Projetos residenciais, comerciais e de interiores desenvolvidos com rigor técnico, clareza espacial e atenção ao cotidiano.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">
+              Converse conosco
+            </a>
+            <a class="text-link" href="./projetos.html">
+              Explorar estudos
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 10H16M11 5L16 10L11 15"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="./assets/images/hero.webp"
+            alt="Fachada arquitetônica contemporânea de múltiplos pavimentos iluminada pela luz dourada do entardecer"
+            width="960"
+            height="640"
+            loading="eager"
+            fetchpriority="high"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- Interactive Featured-Study Switcher -->
+    <section id="estudos-destaque" class="section section--stone" aria-labelledby="estudos-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow">Estudos conceituais</span>
+            <h2 id="estudos-heading" class="section-heading">Investigação espacial, matéria e enquadramento</h2>
+            <p class="section-lead">Pranchas conceituais que ilustram nossa leitura de volumetria, circulação vertical e integração com a iluminação natural.</p>
+          </div>
+          <a class="text-link" href="./projetos.html">
+            Ver galeria completa
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 10H16M11 5L16 10L11 15"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="study-tabs" role="tablist" aria-label="Selecionar estudo arquitetônico em destaque" data-study-tabs>
+          <button
+            class="study-tab"
+            type="button"
+            role="tab"
+            id="tab-residencia"
+            aria-selected="true"
+            aria-controls="panel-residencia"
+            tabindex="0"
+          >
+            Residência Mirante do Vale
+          </button>
+          <button
+            class="study-tab"
+            type="button"
+            role="tab"
+            id="tab-escada"
+            aria-selected="false"
+            aria-controls="panel-escada"
+            tabindex="-1"
+          >
+            Circulação em Concreto
+          </button>
+          <button
+            class="study-tab"
+            type="button"
+            role="tab"
+            id="tab-pavilhao"
+            aria-selected="false"
+            aria-controls="panel-pavilhao"
+            tabindex="-1"
+          >
+            Galeria Cobre Contemporânea
+          </button>
+        </div>
+
+        <article
+          id="panel-residencia"
+          class="study-panel"
+          role="tabpanel"
+          aria-labelledby="tab-residencia"
+        >
+          <div class="study-panel__media">
+            <img
+              src="./assets/images/hero.webp"
+              alt="Estudo conceitual Residência Mirante do Vale com planos horizontais e iluminação natural ao entardecer"
+              width="960"
+              height="640"
+              loading="lazy"
+            >
+          </div>
+          <div class="study-panel__info">
+            <div>
+              <p class="study-panel__meta">Residencial | Estudo conceitual</p>
+              <h3 class="study-panel__title">Residência Mirante do Vale</h3>
+              <p class="study-panel__desc">Composição de volumes sobrepostos com grandes aberturas sombreadas, priorizando ventilação cruzada, proteção solar e transição gradual entre jardim e área social.</p>
+            </div>
+            <div>
+              <dl class="spec-list">
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Tipologia</dt>
+                  <dd class="spec-list__value">Habitação unifamiliar</dd>
+                </div>
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Foco espacial</dt>
+                  <dd class="spec-list__value">Lajes em balanço e transparência</dd>
+                </div>
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Paleta material</dt>
+                  <dd class="spec-list__value">Concreto, esquadrias escuras e madeira</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <article
+          id="panel-escada"
+          class="study-panel"
+          role="tabpanel"
+          aria-labelledby="tab-escada"
+          hidden
+        >
+          <div class="study-panel__media">
+            <img
+              src="./assets/images/detail.webp"
+              alt="Estudo conceitual de escada escultural em concreto aparente com iluminação lateral suave"
+              width="960"
+              height="640"
+              loading="lazy"
+            >
+          </div>
+          <div class="study-panel__info">
+            <div>
+              <p class="study-panel__meta">Interiores | Estudo conceitual</p>
+              <h3 class="study-panel__title">Circulação Escultural em Concreto</h3>
+              <p class="study-panel__desc">Detalhamento de circulação vertical concebida como peça central do ambiente, explorando a geometria limpa do concreto moldado e o contraste da luz zenital.</p>
+            </div>
+            <div>
+              <dl class="spec-list">
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Tipologia</dt>
+                  <dd class="spec-list__value">Arquitetura de interiores</dd>
+                </div>
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Foco espacial</dt>
+                  <dd class="spec-list__value">Geometria estrutural e luz rasante</dd>
+                </div>
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Paleta material</dt>
+                  <dd class="spec-list__value">Concreto mineral e reboco fosco</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <article
+          id="panel-pavilhao"
+          class="study-panel"
+          role="tabpanel"
+          aria-labelledby="tab-pavilhao"
+          hidden
+        >
+          <div class="study-panel__media">
+            <img
+              src="./assets/images/gallery.webp"
+              alt="Estudo conceitual Galeria Cobre Contemporânea com volumetria metálica facetada em bronze acobreado"
+              width="960"
+              height="720"
+              loading="lazy"
+            >
+          </div>
+          <div class="study-panel__info">
+            <div>
+              <p class="study-panel__meta">Comercial | Estudo conceitual</p>
+              <h3 class="study-panel__title">Galeria Cobre Contemporânea</h3>
+              <p class="study-panel__desc">Estudo de volume comercial de forte presença urbana, articulando planos metálicos em tom bronze com recuos estratégicos para acolher circulação e exposição.</p>
+            </div>
+            <div>
+              <dl class="spec-list">
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Tipologia</dt>
+                  <dd class="spec-list__value">Espaço cultural e corporativo</dd>
+                </div>
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Foco espacial</dt>
+                  <dd class="spec-list__value">Envoltória metálica e escala urbana</dd>
+                </div>
+                <div class="spec-list__row">
+                  <dt class="spec-list__label">Paleta material</dt>
+                  <dd class="spec-list__value">Chapas acobreadas, vidro e pedra</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Studio Philosophy Overview -->
+    <section id="filosofia" class="section section--canvas" aria-labelledby="filosofia-heading">
+      <div class="container split-grid">
+        <figure class="framed-image" data-reveal>
+          <img
+            src="./assets/images/about.webp"
+            alt="Sala contemporânea integrada com mobiliário sereno, tons neutros e entrada de luz natural"
+            width="960"
+            height="640"
+            loading="lazy"
+          >
+          <figcaption class="framed-image__caption">Atmosfera interior guiada por calma visual, proporção e conforto acústico.</figcaption>
+        </figure>
+
+        <div class="editorial-copy" data-reveal>
+          <h2 id="filosofia-heading" class="section-heading">Projetar é organizar o tempo, a luz e o uso real dos espaços</h2>
+          <p>A Bento &amp; Vieira Arquitetura conduz cada projeto a partir da leitura criteriosa do terreno, da orientação solar e da rotina de quem vai habitar ou trabalhar no ambiente. Evitamos excessos formais para concentrar valor na permanência e na qualidade construtiva.</p>
+          <p>Do estudo inicial ao detalhamento executivo, cada decisão busca equilíbrio entre estética silenciosa, desempenho ambiental e clareza para a obra.</p>
+
+          <div class="ledger-grid">
+            <div>
+              <h3 class="ledger-item__title">Leitura de implantação</h3>
+              <p class="ledger-item__text">Respostas arquitetônicas ajustadas ao clima, à topografia e ao entorno imediato.</p>
+            </div>
+            <div>
+              <h3 class="ledger-item__title">Documentação precisa</h3>
+              <p class="ledger-item__text">Pranchas técnicas coordenadas para orientar orçamento, fornecedores e execução.</p>
+            </div>
+          </div>
+
+          <div>
+            <a class="text-link" href="./escritorio.html">
+              Conheça o escritório e nosso método
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 10H16M11 5L16 10L11 15"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Summary -->
+    <section id="atuacao" class="section section--stone" aria-labelledby="atuacao-heading">
+      <div class="container services-overview">
+        <div class="editorial-copy" data-reveal>
+          <h2 id="atuacao-heading" class="section-heading">Frentes de atuação em diferentes escalas</h2>
+          <p>Estruturamos escopos completos ou por etapas, acompanhando desde o diagnóstico inicial de viabilidade até a definição fina de materiais e mobiliário.</p>
+          <div>
+            <a class="btn btn--secondary" href="./servicos.html">Ver detalhamento de serviços</a>
+          </div>
+        </div>
+
+        <ul class="services-index" data-reveal>
+          <li class="services-index__item">
+            <h3 class="services-index__title">Arquitetura Residencial</h3>
+            <p class="services-index__desc">Casas contemporâneas concebidas sob medida para o terreno, integrando áreas sociais, privacidade e conforto térmico.</p>
+          </li>
+          <li class="services-index__item">
+            <h3 class="services-index__title">Arquitetura Comercial</h3>
+            <p class="services-index__desc">Espaços corporativos, clínicas, ateliês e pontos comerciais pensados para traduzir identidade e fluidez operacional.</p>
+          </li>
+          <li class="services-index__item">
+            <h3 class="services-index__title">Arquitetura de Interiores</h3>
+            <p class="services-index__desc">Layout, marcenaria sob medida, iluminação técnica, paginação de revestimentos e curadoria de acabamentos.</p>
+          </li>
+          <li class="services-index__item">
+            <h3 class="services-index__title">Reforma e Retrofit</h3>
+            <p class="services-index__desc">Requalificação espacial e atualização técnica de imóveis existentes com respeito à estrutura original.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="perguntas" class="section section--canvas" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="editorial-copy" data-reveal>
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2 id="faq-heading" class="section-heading">Como iniciamos e conduzimos um projeto</h2>
+          <p>Informações objetivas sobre o primeiro atendimento, as entregas técnicas e a organização das etapas de desenvolvimento.</p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>Como funciona o primeiro contato com o escritório?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <p>O contato inicial acontece pelo WhatsApp para entendermos a tipologia do projeto, a localização do imóvel ou terreno e o momento em que você está. A partir dessa conversa, agendamos uma reunião de alinhamento de escopo.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>Quais etapas compõem o desenvolvimento arquitetônico?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>Trabalhamos em fases sequenciais: briefing e levantamento, estudo preliminar com modelos tridimensionais, anteprojeto com definição de materiais, compatibilização com projetos complementares e projeto executivo detalhado para obra.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>Vocês atuam apenas em construções novas ou também em reformas?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Desenvolvemos tanto edificações novas quanto reformas completas, retrofit de fachadas e projetos de interiores residenciais e comerciais, ajustando o escopo às condições técnicas do imóvel existente.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>O atendimento é presencial ou pode ser feito à distância?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>Realizamos reuniões presenciais com agendamento prévio na região de Ourinhos, SP, e também atendemos clientes de outras cidades por meio de reuniões online com apresentações digitais organizadas por etapa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="section section--stone" aria-labelledby="cta-home-heading">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div class="cta-band__copy">
+            <h2 id="cta-home-heading" class="cta-band__title">Tem um terreno, imóvel ou reforma em mente?</h2>
+            <p class="cta-band__text">Envie uma mensagem pelo WhatsApp para alinharmos escopo, prazos e os primeiros passos do seu projeto.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">
+              Converse conosco
+            </a>
+            <a class="btn btn--secondary" href="./contato.html">Informações de contato</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="./index.html" aria-label="Bento e Vieira Arquitetura">
+            <svg class="brand__mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+              <rect x="2" y="2" width="60" height="60" rx="4" fill="#234744"/>
+              <rect x="7" y="7" width="50" height="50" rx="2" fill="none" stroke="#F8F8F6" stroke-opacity="0.28" stroke-width="1.5"/>
+              <path d="M16 17H30C33.8 17 36.5 19.3 36.5 22.8C36.5 25.4 34.8 27.4 32.3 28.2C35.3 29 37.5 31.3 37.5 34.5C37.5 38.5 34.4 41 30 41H16V17ZM20.5 21V26.6H29.1C31 26.6 32.1 25.5 32.1 23.8C32.1 22.1 31 21 29.1 21H20.5ZM20.5 30.4V37H29.6C31.7 37 33 35.8 33 33.7C33 31.6 31.7 30.4 29.6 30.4H20.5Z" fill="#F8F8F6"/>
+              <path d="M35.5 23L42.8 47H47.2L53.5 23H48.8L44.9 39.6L40.3 23H35.5Z" fill="#F8F8F6"/>
+              <line x1="16" y1="47" x2="36" y2="47" stroke="#F8F8F6" stroke-width="2"/>
+            </svg>
+            <span class="brand__name">Bento &amp; Vieira Arquitetura</span>
+          </a>
+          <p class="footer-brand-desc">Arquitetura contemporânea residencial, comercial e de interiores com foco em clareza espacial e precisão construtiva.</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navegação</h2>
+          <ul class="footer-nav">
+            <li><a href="./index.html">Início</a></li>
+            <li><a href="./escritorio.html">Escritório</a></li>
+            <li><a href="./projetos.html">Projetos</a></li>
+            <li><a href="./servicos.html">Serviços</a></li>
+            <li><a href="./contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Contato e referência</h2>
+          <div class="footer-contact">
+            <p><span class="footer-contact__label">WhatsApp:</span> <a href="https://wa.me/5514998951657?text=Ol%C3%A1!%20Vi%20o%20modelo%20de%20site%20de%20Arquitetura%2003%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20desenvolvimento%20de%20um%20site%20semelhante." target="_blank" rel="noopener noreferrer">(14) 99895-1657</a></p>
+            <p><span class="footer-contact__label">Localização de referência:</span> Rua Vitório Christoni, 1500, Vila São Luiz, Ourinhos, SP, CEP 19911-200</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Bento &amp; Vieira Arquitetura. Todos os direitos reservados.</p>
+        <p class="footer-disclaimer">Identidade ilustrativa.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Voltar ao topo da página">
+    <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M10 15V5M5 10L10 5L15 10"/>
+    </svg>
+  </button>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

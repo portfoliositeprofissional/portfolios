@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Marcelo Silva Elétrica">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#123C73"/>
+  <path d="M12 20h10v6M52 44H42v-6" fill="none" stroke="#F8FAFC" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter" opacity="0.88"/>
+  <circle cx="12" cy="20" r="3" fill="#F8FAFC"/>
+  <circle cx="52" cy="44" r="3" fill="#F8FAFC"/>
+  <path d="M36 10L18 35h13l-3 19 18-25H33l3-19z" fill="#E5A400"/>
+</svg>
